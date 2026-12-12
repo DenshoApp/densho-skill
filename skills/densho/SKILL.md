@@ -163,8 +163,9 @@ written as text, `\&amp;`): leave those backslashes in place when you rewrite
 a page. The inside of `~sub~` and `^sup^` is inline Markdown, so a tilde or
 caret in it is `\~` or `\^`, and an address followed by a bracket is written
 `<https://e.com/a>\[b`. Dollars follow the same care: `$5-$10` and
-`$PATH:$HOME` are prose and need nothing, `$x^2$` is a formula, and a formula
-the plain form cannot carry is written `` $`text`$ ``. A table row is one
+`$PATH:$HOME` are prose and need nothing, `$x^2$`, `$16 \div 8 = 2$` and
+`$50\%$` are formulas, and a formula the plain form cannot carry is written
+`` $`text`$ ``, as in `` $`5%`$ ``. A table row is one
 line: a line break in a cell is `<br>`, a pipe is `\|`, an empty cell is `|
 |`, and a list or code block in a cell is flattened to text. A table always
 has a header row: one written without it comes back with its first row as the

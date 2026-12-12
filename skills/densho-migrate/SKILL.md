@@ -123,9 +123,9 @@ examples per source tool. The ones that matter most:
 - **Tables hold one line per row.** Keep `<br>` in a cell for a line break
   (read only there), write a pipe as `\|` and an empty cell as `|  |`; a list
   or code block inside a cell is flattened, so move it out of the table.
-- **Dollars.** `$x^2$` is a formula, but prose such as `$5-$10` or
-  `$PATH:$HOME` stays text and needs no escape; a formula's own dollar is
-  `\$`, and a formula the plain form cannot carry is written `` $`text`$ ``.
+- **Dollars.** `$x^2$`, `$16 \div 8 = 2$` and `$50\%$` are formulas, but prose such as
+  `$5-$10`, `costs $5 and $10` or `$PATH:$HOME` stays text and needs no escape; a formula's own dollar is
+  `\$`, and a formula the plain form cannot carry is written `` $`text`$ `` (`` $`5%`$ ``).
   The checker leaves these forms, and the escapes Densho writes (`\+\+`,
   `\=\=`, `\~`, `\^`, a leading `\:::` spaced or not, `2026\.`, `1\)`, `\+`,
   `\#`, `\&amp;`, `~i\_j~`, `^\[1\]^`, `<https://e.com/a>\[b`), alone.
