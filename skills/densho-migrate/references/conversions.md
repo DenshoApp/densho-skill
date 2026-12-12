@@ -241,15 +241,17 @@ checker accepts these). Leave such escapes alone when converting.
   A ```` ```math ```` fence shows as code, and `\[ ... \]` as text.
 - Inline math is `$x^2$`, with no space just inside the dollars. `\( ... \)`
   is shown as text. A `$...$` is a formula only when its text reads as one:
-  no space just inside, it ends with a letter, a digit or one of
-  `) ] } ' ! | *`, a text starting with a digit holds no space, and no digit
-  follows the closing dollar. So `$x$`, `$x^2$`, `$f(x)$` and `$2x+1$` are
-  formulas, while prose such as `$5-$10`, `from $5 to $10` and
-  `$PATH:$HOME` stays text and needs nothing. A dollar sign inside a
+  no space just inside, it ends with a letter, a digit, one of
+  `) ] } ' ! | *`, a degree sign or `\%`, a text starting with a digit and
+  holding a space also holds a sign of LaTeX or arithmetic (`\ ^ _ = + - < > { } * /`,
+  `× ÷ ± ≠ ≤ ≥ − · √`), and no digit follows the closing dollar. So `$x$`,
+  `$x^2$`, `$f(x)$`, `$2x+1$`, `$16 \div 8 = 2$`, `$50\%$` and `$60°$` are
+  formulas, while prose such as `$5-$10`, `costs $5 and $10`,
+  `about $5 total, in US$` and `$PATH:$HOME` stays text and needs nothing. A dollar sign inside a
   formula is written `\$`.
 - A formula the plain form cannot carry (its text fails that rule, holds a
   bare `$`, or is followed by a digit) is written in GitHub's form,
-  ``$`5\%`$``: the text between backticks, always read as a formula (more
+  ``$`5%`$``: the text between backticks, always read as a formula (more
   backticks when the text holds some, one padding space each side when it
   starts or ends with a space or a backtick). Convert a source's odd inline
   formula to it rather than to a `$...$` that would be read as text.
